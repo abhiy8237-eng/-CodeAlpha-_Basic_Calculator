@@ -1,0 +1,1 @@
+This project is a Basic Calculator Web Application built using HTML, CSS, and JavaScript. It performs standard arithmetic operations like addition, subtraction, multiplication, and division with a simple and user-friendly interface.
